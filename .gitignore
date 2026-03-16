@@ -8,6 +8,6 @@ local.properties
 *.iml
 *.class
 *.log
-board-repair-app/dist-electron/
-board-repair-app/node_modules/
-board-repair-app/dist/
+board-repair-app/
+piratebay-browser-helper/
+torrent_helper/
