@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDFu</string>
+    <string name="hacker_slogan">The Hacker\'s PDF Editor</string>
+    <string name="open_pdf_btn">SECURE OPEN PDF</string>
+    <string name="ad_placeholder">ADVERTISEMENT PLACEHOLDER</string>
+    <string name="unlock_premium_content_desc">Unlock Premium</string>
+    <string name="export_pdf_content_desc">Export PDF</string>
+    <string name="toggle_draw_content_desc">Toggle Draw Mode</string>
+    <string name="saved_success">PDFu Successfully Saved!</string>
+    <string name="saved_error">Failed to export flat PDF.</string>
+</resources>

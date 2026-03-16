@@ -1,0 +1,13 @@
+*.hprof
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+.DS_Store
+*.iml
+*.class
+*.log
+board-repair-app/dist-electron/
+board-repair-app/node_modules/
+board-repair-app/dist/
